@@ -1,5 +1,6 @@
 # 柱状晶 RVE 可视化生成工具
-![Uploading 绘图_柱状晶RVE重构流程.png…]()
+<img width="4521" height="3123" alt="绘图_柱状晶RVE重构流程" src="https://github.com/user-attachments/assets/5aa7f265-da8b-4581-b935-218bd85fc6b4" />
+
 
 双击 `启动工具.bat`（或 `python rve_gui.py`）启动。依赖：Python 3 + numpy, scipy, pandas, matplotlib, PySide6, openpyxl（读 xlsx 时需要）。
 
